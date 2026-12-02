@@ -5896,9 +5896,9 @@
     ],
     "Traits": "Battle Chip/Giga Chip | Navi Era",
     "Skill/Equip Name": "B. Chip: Folder Back",
-    "_legal": [
+    "_legal": {
       "Classic": 1
-    ]
+    }
   },
   "SD05-01": {
     "id": "SD05-01",
@@ -8375,9 +8375,9 @@
     ],
     "Traits": "Program Advance | Navi Era",
     "Skill/Equip Name": "Life Sword",
-    "_legal": [
+    "_legal": {
       "Classic": 1
-    ]
+    }
   },
   "CS03-068": {
     "id": "CS03-068",
@@ -8449,9 +8449,9 @@
     ],
     "Traits": "Program Advance | Navi Era",
     "Skill/Equip Name": "Guts Shoot",
-    "_legal": [
+    "_legal": {
       "Classic": 1
-    ]
+    }
   },
   "CS03-071": {
     "id": "CS03-071",

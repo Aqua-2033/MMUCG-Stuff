@@ -25,6 +25,9 @@
       "Operator",
       "Extra Folder"
     ],
+    "deckRulesets": [
+      "Classic"
+    ],
     "formats": [
       {
         "title": "Classic",

@@ -25,9 +25,6 @@
       "Operator",
       "Extra Folder"
     ],
-    "deckRulesets": [
-      "Classic"
-    ],
     "formats": [
       {
         "title": "Classic",
@@ -41,7 +38,7 @@
     ],
     "deckRulesets": {
       "Classic": {
-        "checkCardLegality": "true",
+        "checkCardLegality": true,
         "general": {
           "min": 50,
           "max": 50,

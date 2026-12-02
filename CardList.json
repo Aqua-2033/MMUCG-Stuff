@@ -19,7 +19,10 @@
     "Element": [
       "Neutral"
     ],
-    "Traits": "Dr. Light's Lab"
+    "Traits": "Dr. Light's Lab",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "SD01-02": {
     "id": "SD01-02",
@@ -42,7 +45,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Beat Barrier",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-03": {
     "id": "SD01-03",
@@ -65,7 +71,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Lab Assistant",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-04": {
     "id": "SD01-04",
@@ -88,7 +97,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Tidying Up",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-05": {
     "id": "SD01-05",
@@ -111,7 +123,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Rolling Bash",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-06": {
     "id": "SD01-06",
@@ -134,7 +149,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Rush Coil",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-07": {
     "id": "SD01-07",
@@ -157,7 +175,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Eddie's Delivery Service",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-08": {
     "id": "SD01-08",
@@ -180,7 +201,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Unstable Charge Shot",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-09": {
     "id": "SD01-09",
@@ -203,7 +227,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Charge Shot",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-10": {
     "id": "SD01-10",
@@ -229,7 +256,10 @@
     "Traits": "Robot | Robot Masters",
     "tokens": [
       "Token001"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-11": {
     "id": "SD01-11",
@@ -252,7 +282,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Energy Fist",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-12": {
     "id": "SD01-12",
@@ -275,7 +308,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Auto's Shop",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-13": {
     "id": "SD01-13",
@@ -298,7 +334,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Routine Maintenance",
-    "Traits": "Human | Dr. Light's Lab"
+    "Traits": "Human | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-14": {
     "id": "SD01-14",
@@ -321,7 +360,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Cossack Catcher",
-    "Traits": "Human | Cossack Citadel"
+    "Traits": "Human | Cossack Citadel",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-15": {
     "id": "SD01-15",
@@ -344,7 +386,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Life Energy",
-    "Traits": "Consumable | Robot Era"
+    "Traits": "Consumable | Robot Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-16": {
     "id": "SD01-16",
@@ -367,7 +412,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Energy Balancer",
-    "Traits": "Parts | Robot Era"
+    "Traits": "Parts | Robot Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-17": {
     "id": "SD01-17",
@@ -390,7 +438,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Weapon Energy",
-    "Traits": "Consumable | Robot Era"
+    "Traits": "Consumable | Robot Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD01-18": {
     "id": "SD01-18",
@@ -413,7 +464,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Energy Tank",
-    "Traits": "Consumable | Robot Era"
+    "Traits": "Consumable | Robot Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-01": {
     "id": "SD02-01",
@@ -435,7 +489,10 @@
     "Element": [
       "Fire"
     ],
-    "Set": "SD02 - Bursting Flames"
+    "Set": "SD02 - Bursting Flames",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "SD02-02": {
     "id": "SD02-02",
@@ -848,7 +905,10 @@
     "Element": [
       "Elec"
     ],
-    "Set": "SD03 - Lightning Battle"
+    "Set": "SD03 - Lightning Battle",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "SD03-02": {
     "id": "SD03-02",
@@ -1268,7 +1328,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "",
-    "Traits": "ACDC Town"
+    "Traits": "ACDC Town",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS01-002": {
     "id": "CS01-002",
@@ -1291,7 +1354,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "",
-    "Traits": "Maverick Hunters"
+    "Traits": "Maverick Hunters",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS01-003": {
     "id": "CS01-003",
@@ -1314,7 +1380,10 @@
     "Element": [
       "Aqua"
     ],
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS01-004": {
     "id": "CS01-004",
@@ -1337,7 +1406,10 @@
     "Element": [
       "Wood"
     ],
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS01-005": {
     "id": "CS01-005",
@@ -1360,7 +1432,10 @@
     "Element": [
       "Dark"
     ],
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS01-006": {
     "id": "CS01-006",
@@ -1383,7 +1458,10 @@
       "Dark"
     ],
     "Skill/Equip Name": "",
-    "Traits": "Sigma's Rebellion"
+    "Traits": "Sigma's Rebellion",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS01-007": {
     "id": "CS01-007",
@@ -1406,7 +1484,10 @@
       "Dark"
     ],
     "Skill/Equip Name": "",
-    "Traits": "Wily Castle"
+    "Traits": "Wily Castle",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS01-008": {
     "id": "CS01-008",
@@ -3811,7 +3892,10 @@
       "Neutral"
     ],
     "Traits": "",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS02-002": {
     "id": "CS02-002",
@@ -3834,7 +3918,10 @@
       "Dark"
     ],
     "Traits": "World Three",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS02-003": {
     "id": "CS02-003",
@@ -3857,7 +3944,10 @@
       "Wind"
     ],
     "Traits": "",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS02-004": {
     "id": "CS02-004",
@@ -3880,7 +3970,10 @@
       "Ground"
     ],
     "Traits": "",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS02-005": {
     "id": "CS02-005",
@@ -5500,7 +5593,10 @@
       "Neutral"
     ],
     "Traits": "ACDC Town",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "SD04-02": {
     "id": "SD04-02",
@@ -5921,7 +6017,10 @@
       "Wood"
     ],
     "Traits": "",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "SD05-02": {
     "id": "SD05-02",
@@ -6344,7 +6443,10 @@
       "Dark"
     ],
     "Traits": "",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 1
+    }
   },
   "SD06-02": {
     "id": "SD06-02",
@@ -6768,7 +6870,10 @@
     ],
     "Traits": "Dr. Light's Lab",
     "Skill/Equip Name": "",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS03-002": {
     "id": "CS03-002",
@@ -6792,7 +6897,10 @@
     ],
     "Traits": "",
     "Skill/Equip Name": "",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS03-003": {
     "id": "CS03-003",
@@ -6816,7 +6924,10 @@
     ],
     "Traits": "Doppler Army",
     "Skill/Equip Name": "",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS03-004": {
     "id": "CS03-004",
@@ -6840,7 +6951,10 @@
     ],
     "Traits": "Gospel",
     "Skill/Equip Name": "",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 1
+    }
   },
   "CS03-005": {
     "id": "CS03-005",

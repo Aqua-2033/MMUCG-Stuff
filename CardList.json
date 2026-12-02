@@ -871,7 +871,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Telly Swarm",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "tokens": [
+      "Token002"
+    ]
   },
   "SD03-03": {
     "id": "SD03-03",
@@ -986,7 +989,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "B. Chip: Remobit",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "tokens": [
+      "Token003"
+    ]
   },
   "SD03-08": {
     "id": "SD03-08",
@@ -1791,7 +1797,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Shockwave",
-    "Traits": "Net Navi | ACDC Town"
+    "Traits": "Net Navi | ACDC Town",
+    "tokens": [
+      "Panel01"
+    ]
   },
   "CS01-025": {
     "id": "CS01-025",
@@ -1952,7 +1961,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Parts Barrage",
-    "Traits": "Robot | Wily Castle"
+    "Traits": "Robot | Wily Castle",
+    "tokens": [
+      "Token004"
+    ]
   },
   "CS01-032": {
     "id": "CS01-032",
@@ -1998,7 +2010,10 @@
       "Fire"
     ],
     "Skill/Equip Name": "B. Chip: Candle",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "tokens": [
+      "Token005"
+    ]
   },
   "CS01-034": {
     "id": "CS01-034",
@@ -2114,7 +2129,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Color Ball",
-    "Traits": "Net Navi | World Three"
+    "Traits": "Net Navi | World Three",
+    "tokens": [
+      "Token006"
+    ]
   },
   "CS01-039": {
     "id": "CS01-039",
@@ -2229,7 +2247,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Kerog Spawn",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "tokens": [
+      "Token007"
+    ]
   },
   "CS01-044": {
     "id": "CS01-044",
@@ -2252,7 +2273,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Bubble Lead",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "tokens": [
+      "Panel02"
+    ]
   },
   "CS01-045": {
     "id": "CS01-045",
@@ -2275,7 +2299,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Shotgun Ice",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
+    "tokens": [
+      "Token008"
+    ]
   },
   "CS01-046": {
     "id": "CS01-046",
@@ -2298,7 +2325,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Freeze Bomb",
-    "Traits": "Net Navi | World Three"
+    "Traits": "Net Navi | World Three",
+    "tokens": [
+      "Token008"
+    ]
   },
   "CS01-047": {
     "id": "CS01-047",
@@ -2344,7 +2374,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Metal Fins",
-    "Traits": "Net Navi"
+    "Traits": "Net Navi",
+    "tokens": [
+      "Panel02"
+    ]
   },
   "CS01-049": {
     "id": "CS01-049",
@@ -2597,7 +2630,10 @@
       "Wood"
     ],
     "Traits": "Virus",
-    "Skill/Equip Name": "B. Chip: Spice"
+    "Skill/Equip Name": "B. Chip: Spice",
+    "tokens": [
+      "Panel03"
+    ]
   },
   "CS01-060": {
     "id": "CS01-060",
@@ -2643,7 +2679,10 @@
       "Wood"
     ],
     "Traits": "Mechaniloid",
-    "Skill/Equip Name": "Hive Swarm"
+    "Skill/Equip Name": "Hive Swarm",
+    "tokens": [
+      "Token009"
+    ]
   },
   "CS01-062": {
     "id": "CS01-062",
@@ -2666,7 +2705,10 @@
       "Wood"
     ],
     "Traits": "Reploid/Maverick | Repliforce",
-    "Skill/Equip Name": "EX Skill: Kuuenbu"
+    "Skill/Equip Name": "EX Skill: Kuuenbu",
+    "tokens": [
+      "Token010"
+    ]
   },
   "CS01-063": {
     "id": "CS01-063",
@@ -2781,7 +2823,10 @@
       "Wood"
     ],
     "Traits": "Net Navi",
-    "Skill/Equip Name": "Death Forest"
+    "Skill/Equip Name": "Death Forest",
+    "tokens": [
+      "Token011"
+    ]
   },
   "CS01-068": {
     "id": "CS01-068",
@@ -3311,7 +3356,10 @@
       "Aqua"
     ],
     "Traits": "Human/Net Op",
-    "Skill/Equip Name": "Fishing Spot"
+    "Skill/Equip Name": "Fishing Spot",
+    "tokens": [
+      "Panel02"
+    ]
   },
   "CS01-091": {
     "id": "CS01-091",
@@ -3357,7 +3405,10 @@
       "Wood"
     ],
     "Traits": "Human/Net Op",
-    "Skill/Equip Name": "Nature Conservation"
+    "Skill/Equip Name": "Nature Conservation",
+    "tokens": [
+      "Panel03"
+    ]
   },
   "CS01-093": {
     "id": "CS01-093",
@@ -3564,7 +3615,10 @@
       "Fire"
     ],
     "Traits": "Battle Chip | Navi Era",
-    "Skill/Equip Name": "B. Chip: Lava Seed"
+    "Skill/Equip Name": "B. Chip: Lava Seed",
+    "tokens": [
+      "Panel04"
+    ]
   },
   "CS01-102": {
     "id": "CS01-102",
@@ -3587,7 +3641,10 @@
       "Aqua"
     ],
     "Traits": "Battle Chip | Navi Era",
-    "Skill/Equip Name": "B. Chip: Sea Seed"
+    "Skill/Equip Name": "B. Chip: Sea Seed",
+    "tokens": [
+      "Panel02"
+    ]
   },
   "CS01-103": {
     "id": "CS01-103",
@@ -3610,7 +3667,10 @@
       "Wood"
     ],
     "Traits": "Battle Chip | Navi Era",
-    "Skill/Equip Name": "B. Chip: Grass Seed"
+    "Skill/Equip Name": "B. Chip: Grass Seed",
+    "tokens": [
+      "Panel03"
+    ]
   },
   "CS01-104": {
     "id": "CS01-104",
@@ -3656,7 +3716,10 @@
       "Dark"
     ],
     "Traits": "Battle Chip | Navi Era",
-    "Skill/Equip Name": "B. Chip: Poison Seed"
+    "Skill/Equip Name": "B. Chip: Poison Seed",
+    "tokens": [
+      "Panel05"
+    ]
   },
   "CS01-106": {
     "id": "CS01-106",

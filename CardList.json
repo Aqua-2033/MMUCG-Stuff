@@ -515,7 +515,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Changkey Jump",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-03": {
     "id": "SD02-03",
@@ -538,7 +541,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Fire Ball",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-04": {
     "id": "SD02-04",
@@ -561,7 +567,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Flamethrower Turret",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-05": {
     "id": "SD02-05",
@@ -584,7 +593,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "B. Chip: Fire Tower",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-06": {
     "id": "SD02-06",
@@ -607,7 +619,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "B. Chip: Burner",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-07": {
     "id": "SD02-07",
@@ -630,7 +645,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Changkey Throw",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-08": {
     "id": "SD02-08",
@@ -653,7 +671,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Fire Storm",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-09": {
     "id": "SD02-09",
@@ -676,7 +697,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Heat Press",
-    "Traits": "Net Navi | World Three"
+    "Traits": "Net Navi | World Three",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-10": {
     "id": "SD02-10",
@@ -699,7 +723,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Turbo Wheel",
-    "Traits": "Net Navi"
+    "Traits": "Net Navi",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-11": {
     "id": "SD02-11",
@@ -722,7 +749,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Rising Fire",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Repliforce"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Repliforce",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-12": {
     "id": "SD02-12",
@@ -745,7 +775,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Army Operator",
-    "Traits": "Reploid | Maverick Hunters/Repliforce"
+    "Traits": "Reploid | Maverick Hunters/Repliforce",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-13": {
     "id": "SD02-13",
@@ -768,7 +801,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "B. Chip: Blower",
-    "Traits": "Human/Net Op"
+    "Traits": "Human/Net Op",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-14": {
     "id": "SD02-14",
@@ -791,7 +827,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "B. Chip: Fire +20",
-    "Traits": "Human/Net Op | World Three"
+    "Traits": "Human/Net Op | World Three",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-15": {
     "id": "SD02-15",
@@ -814,7 +853,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Item-1",
-    "Traits": "Transportation | Robot Era"
+    "Traits": "Transportation | Robot Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-16": {
     "id": "SD02-16",
@@ -837,7 +879,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Saber Extend",
-    "Traits": "Parts | Reploid Era"
+    "Traits": "Parts | Reploid Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-17": {
     "id": "SD02-17",
@@ -860,7 +905,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Buster Plus",
-    "Traits": "Parts | Reploid Era"
+    "Traits": "Parts | Reploid Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD02-18": {
     "id": "SD02-18",
@@ -883,7 +931,10 @@
     ],
     "Set": "SD02 - Bursting Flames",
     "Skill/Equip Name": "Heat Armor",
-    "Traits": "Program | Navi Era"
+    "Traits": "Program | Navi Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-01": {
     "id": "SD03-01",
@@ -934,7 +985,10 @@
     "Traits": "Robot",
     "tokens": [
       "Token002"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-03": {
     "id": "SD03-03",
@@ -957,7 +1011,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Missile & Spark",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-04": {
     "id": "SD03-04",
@@ -980,7 +1037,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Spread Spark",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-05": {
     "id": "SD03-05",
@@ -1003,7 +1063,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Energy Balls",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-06": {
     "id": "SD03-06",
@@ -1026,7 +1089,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "B. Chip: Thunder",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-07": {
     "id": "SD03-07",
@@ -1052,7 +1118,10 @@
     "Traits": "Virus",
     "tokens": [
       "Token003"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-08": {
     "id": "SD03-08",
@@ -1075,7 +1144,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Time Stopper",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-09": {
     "id": "SD03-09",
@@ -1098,7 +1170,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Ring Rang",
-    "Traits": "Net Navi"
+    "Traits": "Net Navi",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-10": {
     "id": "SD03-10",
@@ -1121,7 +1196,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Electrick Spark",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-11": {
     "id": "SD03-11",
@@ -1144,7 +1222,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Sequence Bolt",
-    "Traits": "Net Navi | World Three"
+    "Traits": "Net Navi | World Three",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-12": {
     "id": "SD03-12",
@@ -1167,7 +1248,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "B. Chip: Elec +10",
-    "Traits": "Human/Net Op | World Three"
+    "Traits": "Human/Net Op | World Three",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-13": {
     "id": "SD03-13",
@@ -1190,7 +1274,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Attack Absorb",
-    "Traits": "Reploid/Maverick | Doppler Army"
+    "Traits": "Reploid/Maverick | Doppler Army",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-14": {
     "id": "SD03-14",
@@ -1213,7 +1300,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Pacemaker Program",
-    "Traits": "Human/Net Op"
+    "Traits": "Human/Net Op",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-15": {
     "id": "SD03-15",
@@ -1236,7 +1326,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "B. Chip: White Capsule",
-    "Traits": "Battle Chip | Navi Era"
+    "Traits": "Battle Chip | Navi Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-16": {
     "id": "SD03-16",
@@ -1259,7 +1352,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Hyper Charge",
-    "Traits": "Parts | Reploid Era"
+    "Traits": "Parts | Reploid Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-17": {
     "id": "SD03-17",
@@ -1282,7 +1378,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Elec Armor",
-    "Traits": "Program | Navi Era"
+    "Traits": "Program | Navi Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "SD03-18": {
     "id": "SD03-18",
@@ -1305,7 +1404,10 @@
     ],
     "Set": "SD03 - Lightning Battle",
     "Skill/Equip Name": "Magnet Beam",
-    "Traits": "Transportation | Robot Era"
+    "Traits": "Transportation | Robot Era",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-001": {
     "id": "CS01-001",
@@ -1510,7 +1612,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Recon Flight",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-009": {
     "id": "CS01-009",
@@ -1533,7 +1638,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Met Helmet",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-010": {
     "id": "CS01-010",
@@ -1556,7 +1664,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Barrier Bash",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-011": {
     "id": "CS01-011",
@@ -1579,7 +1690,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Mace Strike",
-    "Traits": "Reploid"
+    "Traits": "Reploid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-012": {
     "id": "CS01-012",
@@ -1602,7 +1716,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Block and Counter",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-013": {
     "id": "CS01-013",
@@ -1625,7 +1742,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "B. Chip: Cannon",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-014": {
     "id": "CS01-014",
@@ -1648,7 +1768,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "B. Chip: Long Sword",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-015": {
     "id": "CS01-015",
@@ -1671,7 +1794,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Bomb Launcher",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-016": {
     "id": "CS01-016",
@@ -1694,7 +1820,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Eye Stomp",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-017": {
     "id": "CS01-017",
@@ -1717,7 +1846,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Heart Flash",
-    "Traits": "Net Navi | ACDC Town"
+    "Traits": "Net Navi | ACDC Town",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-018": {
     "id": "CS01-018",
@@ -1740,7 +1872,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Rolling Cutter",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-019": {
     "id": "CS01-019",
@@ -1763,7 +1898,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Shopping Spree",
-    "Traits": "Net Navi | ACDC Town"
+    "Traits": "Net Navi | ACDC Town",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-020": {
     "id": "CS01-020",
@@ -1786,7 +1924,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Axl Bullets",
-    "Traits": "Reploid | Maverick Hunters/Red Alert"
+    "Traits": "Reploid | Maverick Hunters/Red Alert",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-021": {
     "id": "CS01-021",
@@ -1809,7 +1950,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Boomerang Cutter",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-022": {
     "id": "CS01-022",
@@ -1832,7 +1976,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Die Bomb",
-    "Traits": "Net Navi | ACDC Town/World Three"
+    "Traits": "Net Navi | ACDC Town/World Three",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-023": {
     "id": "CS01-023",
@@ -1855,7 +2002,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Proto Shield",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-024": {
     "id": "CS01-024",
@@ -1881,7 +2031,10 @@
     "Traits": "Net Navi | ACDC Town",
     "tokens": [
       "Panel01"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-025": {
     "id": "CS01-025",
@@ -1904,7 +2057,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Weapon Copy System",
-    "Traits": "Robot | Dr. Light's Lab"
+    "Traits": "Robot | Dr. Light's Lab",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-026": {
     "id": "CS01-026",
@@ -1927,7 +2083,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Reploid Progenitor",
-    "Traits": "Reploid | Maverick Hunters"
+    "Traits": "Reploid | Maverick Hunters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-027": {
     "id": "CS01-027",
@@ -1950,7 +2109,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Hyper Bomb",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-028": {
     "id": "CS01-028",
@@ -1973,7 +2135,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Electroshock Bullet",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-029": {
     "id": "CS01-029",
@@ -1996,7 +2161,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "B. Chip: Mini Bomb",
-    "Traits": "Net Navi | ACDC Town"
+    "Traits": "Net Navi | ACDC Town",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-030": {
     "id": "CS01-030",
@@ -2019,7 +2187,10 @@
       "Neutral"
     ],
     "Skill/Equip Name": "Zero Buster",
-    "Traits": "Reploid | Maverick Hunters"
+    "Traits": "Reploid | Maverick Hunters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-031": {
     "id": "CS01-031",
@@ -2045,7 +2216,10 @@
     "Traits": "Robot | Wily Castle",
     "tokens": [
       "Token004"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-032": {
     "id": "CS01-032",
@@ -2068,7 +2242,10 @@
       "Fire"
     ],
     "Skill/Equip Name": "B. Chip: Heat Shot",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-033": {
     "id": "CS01-033",
@@ -2094,7 +2271,10 @@
     "Traits": "Virus",
     "tokens": [
       "Token005"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-034": {
     "id": "CS01-034",
@@ -2117,7 +2297,10 @@
       "Fire"
     ],
     "Skill/Equip Name": "Fire Arm",
-    "Traits": "Net Navi | World Three"
+    "Traits": "Net Navi | World Three",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-035": {
     "id": "CS01-035",
@@ -2140,7 +2323,10 @@
       "Fire"
     ],
     "Skill/Equip Name": "Speed Burner",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-036": {
     "id": "CS01-036",
@@ -2163,7 +2349,10 @@
       "Fire"
     ],
     "Skill/Equip Name": "Atomic Fire",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-037": {
     "id": "CS01-037",
@@ -2186,7 +2375,10 @@
       "Fire"
     ],
     "Skill/Equip Name": "Fire Wave",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-038": {
     "id": "CS01-038",
@@ -2213,7 +2405,10 @@
     "Traits": "Net Navi | World Three",
     "tokens": [
       "Token006"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-039": {
     "id": "CS01-039",
@@ -2236,7 +2431,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Torpedo Rush",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-040": {
     "id": "CS01-040",
@@ -2259,7 +2457,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "B. Chip: Bubble Cross",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-041": {
     "id": "CS01-041",
@@ -2282,7 +2483,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Electrified Body",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-042": {
     "id": "CS01-042",
@@ -2305,7 +2509,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Devouring Trap",
-    "Traits": "Mechaniloid"
+    "Traits": "Mechaniloid",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-043": {
     "id": "CS01-043",
@@ -2331,7 +2538,10 @@
     "Traits": "Robot",
     "tokens": [
       "Token007"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-044": {
     "id": "CS01-044",
@@ -2357,7 +2567,10 @@
     "Traits": "Robot | Robot Masters",
     "tokens": [
       "Panel02"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-045": {
     "id": "CS01-045",
@@ -2383,7 +2596,10 @@
     "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
     "tokens": [
       "Token008"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-046": {
     "id": "CS01-046",
@@ -2409,7 +2625,10 @@
     "Traits": "Net Navi | World Three",
     "tokens": [
       "Token008"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-047": {
     "id": "CS01-047",
@@ -2432,7 +2651,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Homing Torpedo",
-    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion"
+    "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-048": {
     "id": "CS01-048",
@@ -2458,7 +2680,10 @@
     "Traits": "Net Navi",
     "tokens": [
       "Panel02"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-049": {
     "id": "CS01-049",
@@ -2481,7 +2706,10 @@
       "Aqua"
     ],
     "Skill/Equip Name": "Frost Shield",
-    "Traits": "Reploid/Maverick | Doppler Army"
+    "Traits": "Reploid/Maverick | Doppler Army",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-050": {
     "id": "CS01-050",
@@ -2504,7 +2732,10 @@
       "Elec"
     ],
     "Skill/Equip Name": "B. Chip: Zap Ring",
-    "Traits": "Virus"
+    "Traits": "Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-051": {
     "id": "CS01-051",
@@ -2527,7 +2758,10 @@
       "Elec"
     ],
     "Skill/Equip Name": "Thunder Chariot",
-    "Traits": "Robot"
+    "Traits": "Robot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-052": {
     "id": "CS01-052",
@@ -2550,7 +2784,10 @@
       "Elec"
     ],
     "Skill/Equip Name": "Spark Shock",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-053": {
     "id": "CS01-053",
@@ -2573,7 +2810,10 @@
       "Elec"
     ],
     "Skill/Equip Name": "Ray Splasher",
-    "Traits": "Reploid/Maverick | Doppler Army"
+    "Traits": "Reploid/Maverick | Doppler Army",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-054": {
     "id": "CS01-054",
@@ -2596,7 +2836,10 @@
       "Elec"
     ],
     "Skill/Equip Name": "Magnet Missile",
-    "Traits": "Robot | Robot Masters"
+    "Traits": "Robot | Robot Masters",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-055": {
     "id": "CS01-055",
@@ -2619,7 +2862,10 @@
       "Elec"
     ],
     "Traits": "Robot | Robot Masters",
-    "Skill/Equip Name": "Thunder Beam"
+    "Skill/Equip Name": "Thunder Beam",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-056": {
     "id": "CS01-056",
@@ -2642,7 +2888,10 @@
       "Elec"
     ],
     "Traits": "Reploid/Maverick | Doppler Army",
-    "Skill/Equip Name": "Triad Thunder"
+    "Skill/Equip Name": "Triad Thunder",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-057": {
     "id": "CS01-057",
@@ -2665,7 +2914,10 @@
       "Wood"
     ],
     "Traits": "Reploid",
-    "Skill/Equip Name": "Foliage"
+    "Skill/Equip Name": "Foliage",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-058": {
     "id": "CS01-058",
@@ -2688,7 +2940,10 @@
       "Wood"
     ],
     "Traits": "Robot",
-    "Skill/Equip Name": "Petit Shot"
+    "Skill/Equip Name": "Petit Shot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-059": {
     "id": "CS01-059",
@@ -2714,7 +2969,10 @@
     "Skill/Equip Name": "B. Chip: Spice",
     "tokens": [
       "Panel03"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-060": {
     "id": "CS01-060",
@@ -2737,7 +2995,10 @@
       "Wood"
     ],
     "Traits": "Virus",
-    "Skill/Equip Name": "B. Chip: Poison Mask"
+    "Skill/Equip Name": "B. Chip: Poison Mask",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-061": {
     "id": "CS01-061",
@@ -2763,7 +3024,10 @@
     "Skill/Equip Name": "Hive Swarm",
     "tokens": [
       "Token009"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-062": {
     "id": "CS01-062",
@@ -2789,7 +3053,10 @@
     "Skill/Equip Name": "EX Skill: Kuuenbu",
     "tokens": [
       "Token010"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-063": {
     "id": "CS01-063",
@@ -2812,7 +3079,10 @@
       "Wood"
     ],
     "Traits": "Reploid/Maverick | Sigma's Rebellion",
-    "Skill/Equip Name": "Strike Chain"
+    "Skill/Equip Name": "Strike Chain",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-064": {
     "id": "CS01-064",
@@ -2835,7 +3105,10 @@
       "Wood"
     ],
     "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
-    "Skill/Equip Name": "Chameleon Sting"
+    "Skill/Equip Name": "Chameleon Sting",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-065": {
     "id": "CS01-065",
@@ -2858,7 +3131,10 @@
       "Wood"
     ],
     "Traits": "Robot | Robot Masters",
-    "Skill/Equip Name": "Search Snake"
+    "Skill/Equip Name": "Search Snake",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-066": {
     "id": "CS01-066",
@@ -2881,7 +3157,10 @@
       "Wood"
     ],
     "Traits": "Net Navi | Nebula",
-    "Skill/Equip Name": "Needle Cannon"
+    "Skill/Equip Name": "Needle Cannon",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-067": {
     "id": "CS01-067",
@@ -2907,7 +3186,10 @@
     "Skill/Equip Name": "Death Forest",
     "tokens": [
       "Token011"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-068": {
     "id": "CS01-068",
@@ -2930,7 +3212,10 @@
       "Dark"
     ],
     "Traits": "Mechaniloid",
-    "Skill/Equip Name": "Scrap Recycle"
+    "Skill/Equip Name": "Scrap Recycle",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-069": {
     "id": "CS01-069",
@@ -2953,7 +3238,10 @@
       "Dark"
     ],
     "Traits": "Robot",
-    "Skill/Equip Name": "Rolling Skull"
+    "Skill/Equip Name": "Rolling Skull",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-070": {
     "id": "CS01-070",
@@ -2976,7 +3264,10 @@
       "Dark"
     ],
     "Traits": "Virus",
-    "Skill/Equip Name": "B. Chip: Invisible"
+    "Skill/Equip Name": "B. Chip: Invisible",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-071": {
     "id": "CS01-071",
@@ -2999,7 +3290,10 @@
       "Dark"
     ],
     "Traits": "Robot",
-    "Skill/Equip Name": "Junk Block"
+    "Skill/Equip Name": "Junk Block",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-072": {
     "id": "CS01-072",
@@ -3022,7 +3316,10 @@
       "Dark"
     ],
     "Traits": "Mechaniloid",
-    "Skill/Equip Name": "Scrap Combining"
+    "Skill/Equip Name": "Scrap Combining",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-073": {
     "id": "CS01-073",
@@ -3045,7 +3342,10 @@
       "Dark"
     ],
     "Traits": "Robot | Robot Masters",
-    "Skill/Equip Name": "Shadow Blade"
+    "Skill/Equip Name": "Shadow Blade",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-074": {
     "id": "CS01-074",
@@ -3068,7 +3368,10 @@
       "Dark"
     ],
     "Traits": "Reploid/Maverick | Sigma's Rebellion",
-    "Skill/Equip Name": "Silk Shot"
+    "Skill/Equip Name": "Silk Shot",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-075": {
     "id": "CS01-075",
@@ -3091,7 +3394,10 @@
       "Dark"
     ],
     "Traits": "Net Navi",
-    "Skill/Equip Name": "Skull Crush"
+    "Skill/Equip Name": "Skull Crush",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-076": {
     "id": "CS01-076",
@@ -3114,7 +3420,10 @@
       "Dark"
     ],
     "Traits": "Robot | Wily Castle",
-    "Skill/Equip Name": "Bass Buster"
+    "Skill/Equip Name": "Bass Buster",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-077": {
     "id": "CS01-077",
@@ -3137,7 +3446,10 @@
       "Dark"
     ],
     "Traits": "Net Navi | World Three",
-    "Skill/Equip Name": "Virus Summon"
+    "Skill/Equip Name": "Virus Summon",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-078": {
     "id": "CS01-078",
@@ -3160,7 +3472,10 @@
       "Dark"
     ],
     "Traits": "Net Navi | World Three",
-    "Skill/Equip Name": "Curse Attack"
+    "Skill/Equip Name": "Curse Attack",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-079": {
     "id": "CS01-079",
@@ -3183,7 +3498,10 @@
       "Neutral"
     ],
     "Traits": "Reploid | Maverick Hunters",
-    "Skill/Equip Name": "Installing Parts"
+    "Skill/Equip Name": "Installing Parts",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-080": {
     "id": "CS01-080",
@@ -3206,7 +3524,10 @@
       "Neutral"
     ],
     "Traits": "Reploid | Maverick Hunters",
-    "Skill/Equip Name": "Danger Warning"
+    "Skill/Equip Name": "Danger Warning",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-081": {
     "id": "CS01-081",
@@ -3229,7 +3550,10 @@
       "Neutral"
     ],
     "Traits": "Human/Net Op | ACDC Town",
-    "Skill/Equip Name": "B. Chip: Guts Punch"
+    "Skill/Equip Name": "B. Chip: Guts Punch",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-082": {
     "id": "CS01-082",
@@ -3252,7 +3576,10 @@
       "Neutral"
     ],
     "Traits": "Human | Dr. Light's Lab",
-    "Skill/Equip Name": "Robotics Research"
+    "Skill/Equip Name": "Robotics Research",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-083": {
     "id": "CS01-083",
@@ -3275,7 +3602,10 @@
       "Neutral"
     ],
     "Traits": "Human/Net Op",
-    "Skill/Equip Name": "B. Chip: Wide Sword"
+    "Skill/Equip Name": "B. Chip: Wide Sword",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-084": {
     "id": "CS01-084",
@@ -3298,7 +3628,10 @@
       "Neutral"
     ],
     "Traits": "Human/Net Op | ACDC Town",
-    "Skill/Equip Name": "B. Chip: Buster Plus"
+    "Skill/Equip Name": "B. Chip: Buster Plus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-085": {
     "id": "CS01-085",
@@ -3321,7 +3654,10 @@
       "Neutral"
     ],
     "Traits": "Human/Net Op | ACDC Town",
-    "Skill/Equip Name": "Rare Chip Shopping"
+    "Skill/Equip Name": "Rare Chip Shopping",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-086": {
     "id": "CS01-086",
@@ -3344,7 +3680,10 @@
       "Neutral"
     ],
     "Traits": "Human/Net Op | ACDC Town",
-    "Skill/Equip Name": "B. Chip: Recovery +50"
+    "Skill/Equip Name": "B. Chip: Recovery +50",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-087": {
     "id": "CS01-087",
@@ -3367,7 +3706,10 @@
       "Neutral"
     ],
     "Traits": "Human/Net Op | ACDC Town/World Three",
-    "Skill/Equip Name": "B. Chip: Attack +10"
+    "Skill/Equip Name": "B. Chip: Attack +10",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-088": {
     "id": "CS01-088",
@@ -3390,7 +3732,10 @@
       "Neutral"
     ],
     "Traits": "Reploid | Maverick Hunters",
-    "Skill/Equip Name": "Hunter Rank"
+    "Skill/Equip Name": "Hunter Rank",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-089": {
     "id": "CS01-089",
@@ -3414,7 +3759,10 @@
       "Aqua"
     ],
     "Traits": "Human/Net Op | World Three",
-    "Skill/Equip Name": "Red Lights"
+    "Skill/Equip Name": "Red Lights",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-090": {
     "id": "CS01-090",
@@ -3440,7 +3788,10 @@
     "Skill/Equip Name": "Fishing Spot",
     "tokens": [
       "Panel02"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-091": {
     "id": "CS01-091",
@@ -3463,7 +3814,10 @@
       "Aqua"
     ],
     "Traits": "Human/Net Op | World Three",
-    "Skill/Equip Name": "System Freeze"
+    "Skill/Equip Name": "System Freeze",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-092": {
     "id": "CS01-092",
@@ -3489,7 +3843,10 @@
     "Skill/Equip Name": "Nature Conservation",
     "tokens": [
       "Panel03"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-093": {
     "id": "CS01-093",
@@ -3512,7 +3869,10 @@
       "Wood"
     ],
     "Traits": "Human/Net Op | Nebula",
-    "Skill/Equip Name": "Tactical Sabotage"
+    "Skill/Equip Name": "Tactical Sabotage",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-094": {
     "id": "CS01-094",
@@ -3535,7 +3895,10 @@
       "Dark"
     ],
     "Traits": "Human/Net OP | World Three",
-    "Skill/Equip Name": "Meditation"
+    "Skill/Equip Name": "Meditation",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-095": {
     "id": "CS01-095",
@@ -3558,7 +3921,10 @@
       "Dark"
     ],
     "Traits": "Human | Wily Castle",
-    "Skill/Equip Name": "Dr. Wily"
+    "Skill/Equip Name": "Dr. Wily",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-096": {
     "id": "CS01-096",
@@ -3581,7 +3947,10 @@
       "Dark"
     ],
     "Traits": "Human/Net Op",
-    "Skill/Equip Name": "Clairvoyance"
+    "Skill/Equip Name": "Clairvoyance",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-097": {
     "id": "CS01-097",
@@ -3604,7 +3973,10 @@
       "Neutral"
     ],
     "Traits": "Parts/First Armor | Reploid Era",
-    "Skill/Equip Name": "Leg Parts"
+    "Skill/Equip Name": "Leg Parts",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-098": {
     "id": "CS01-098",
@@ -3627,7 +3999,10 @@
       "Neutral"
     ],
     "Traits": "Transportation | Robot Era",
-    "Skill/Equip Name": "Item-2"
+    "Skill/Equip Name": "Item-2",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-099": {
     "id": "CS01-099",
@@ -3650,7 +4025,10 @@
       "Neutral"
     ],
     "Traits": "Parts | Reploid Era",
-    "Skill/Equip Name": "Life Up"
+    "Skill/Equip Name": "Life Up",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-100": {
     "id": "CS01-100",
@@ -3673,7 +4051,10 @@
       "Neutral"
     ],
     "Traits": "Parts/First Armor | Reploid Era",
-    "Skill/Equip Name": "Arm Parts"
+    "Skill/Equip Name": "Arm Parts",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-101": {
     "id": "CS01-101",
@@ -3699,7 +4080,10 @@
     "Skill/Equip Name": "B. Chip: Lava Seed",
     "tokens": [
       "Panel04"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-102": {
     "id": "CS01-102",
@@ -3725,7 +4109,10 @@
     "Skill/Equip Name": "B. Chip: Sea Seed",
     "tokens": [
       "Panel02"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-103": {
     "id": "CS01-103",
@@ -3751,7 +4138,10 @@
     "Skill/Equip Name": "B. Chip: Grass Seed",
     "tokens": [
       "Panel03"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-104": {
     "id": "CS01-104",
@@ -3774,7 +4164,10 @@
       "Dark"
     ],
     "Traits": "Virus | Reploid Era",
-    "Skill/Equip Name": "Sigma Virus"
+    "Skill/Equip Name": "Sigma Virus",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-105": {
     "id": "CS01-105",
@@ -3800,7 +4193,10 @@
     "Skill/Equip Name": "B. Chip: Poison Seed",
     "tokens": [
       "Panel05"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-106": {
     "id": "CS01-106",
@@ -3823,7 +4219,10 @@
       "Neutral"
     ],
     "Traits": "Net Navi",
-    "Skill/Equip Name": "B. Chip: Variable Sword"
+    "Skill/Equip Name": "B. Chip: Variable Sword",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-107": {
     "id": "CS01-107",
@@ -3846,7 +4245,10 @@
       "Dark"
     ],
     "Traits": "Reploid/Maverick | Maverick Hunters/Sigma's Rebellion",
-    "Skill/Equip Name": "Beam Saber"
+    "Skill/Equip Name": "Beam Saber",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS01-108": {
     "id": "CS01-108",
@@ -3869,7 +4271,10 @@
       "Dark"
     ],
     "Traits": "Machine | Wily Castle",
-    "Skill/Equip Name": ""
+    "Skill/Equip Name": "",
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS02-001": {
     "id": "CS02-001",

@@ -7737,7 +7737,10 @@
     ],
     "Traits": "Virus",
     "Skill/Equip Name": "B. Chip: Iron Shield",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-006": {
     "id": "CS03-006",
@@ -7761,7 +7764,10 @@
     ],
     "Traits": "Robot | Dr. Light's Lab",
     "Skill/Equip Name": "Rush Jet",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-007": {
     "id": "CS03-007",
@@ -7785,7 +7791,10 @@
     ],
     "Traits": "Robot | Robot Masters",
     "Skill/Equip Name": "Needle Cannon",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-008": {
     "id": "CS03-008",
@@ -7811,7 +7820,10 @@
     "Skill/Equip Name": "Gate Soldiers",
     "tokens": [
       "Token021"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-009": {
     "id": "CS03-009",
@@ -7835,7 +7847,10 @@
     ],
     "Traits": "Robot | Robot Masters",
     "Skill/Equip Name": "Top Spin",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-010": {
     "id": "CS03-010",
@@ -7859,7 +7874,10 @@
     ],
     "Traits": "Net Navi | Gospel",
     "Skill/Equip Name": "Quick Boomerang",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-011": {
     "id": "CS03-011",
@@ -7883,7 +7901,10 @@
     ],
     "Traits": "Robot | Robot Masters",
     "Skill/Equip Name": "Crash Bomb",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-012": {
     "id": "CS03-012",
@@ -7907,7 +7928,10 @@
     ],
     "Traits": "Robot | Dr. Light's Lab",
     "Skill/Equip Name": "Weapon Get",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-013": {
     "id": "CS03-013",
@@ -7931,7 +7955,10 @@
     ],
     "Traits": "Machine",
     "Skill/Equip Name": "Dash Punch",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-014": {
     "id": "CS03-014",
@@ -7955,7 +7982,10 @@
     ],
     "Traits": "Virus",
     "Skill/Equip Name": "B. Chip: Line Out",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-015": {
     "id": "CS03-015",
@@ -7979,7 +8009,10 @@
     ],
     "Traits": "Virus",
     "Skill/Equip Name": "B. Chip: Meteor",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-016": {
     "id": "CS03-016",
@@ -8003,7 +8036,10 @@
     ],
     "Traits": "Reploid | Maverick Hunters",
     "Skill/Equip Name": "Rising Fire",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-017": {
     "id": "CS03-017",
@@ -8027,7 +8063,10 @@
     ],
     "Traits": "Reploid/Maverick | Reploid",
     "Skill/Equip Name": "Ground Fire",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-018": {
     "id": "CS03-018",
@@ -8051,7 +8090,10 @@
     ],
     "Traits": "Robot | Wily Castle",
     "Skill/Equip Name": "Fireball Volley",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-019": {
     "id": "CS03-019",
@@ -8077,7 +8119,10 @@
     "Skill/Equip Name": "Ground Freeze",
     "tokens": [
       "Panel07"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-020": {
     "id": "CS03-020",
@@ -8101,7 +8146,10 @@
     ],
     "Traits": "Reploid",
     "Skill/Equip Name": "Snow Glider",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-021": {
     "id": "CS03-021",
@@ -8126,7 +8174,10 @@
     ],
     "Traits": "Net Navi | Team Colonel",
     "Skill/Equip Name": "Shocking Melody",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-022": {
     "id": "CS03-022",
@@ -8152,7 +8203,10 @@
     "Skill/Equip Name": "Aqua Shot",
     "tokens": [
       "Panel02"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-023": {
     "id": "CS03-023",
@@ -8176,7 +8230,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army",
     "Skill/Equip Name": "Spinning Blade",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-024": {
     "id": "CS03-024",
@@ -8201,7 +8258,10 @@
     ],
     "Traits": "Net Navi | Gospel",
     "Skill/Equip Name": "Icicle Fall",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-025": {
     "id": "CS03-025",
@@ -8227,7 +8287,10 @@
     "Skill/Equip Name": "Aquatic Defense System",
     "tokens": [
       "Token022"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-026": {
     "id": "CS03-026",
@@ -8251,7 +8314,10 @@
     ],
     "Traits": "Virus",
     "Skill/Equip Name": "B. Chip: Magnet Bomb",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-027": {
     "id": "CS03-027",
@@ -8275,7 +8341,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army/Nightmare Police",
     "Skill/Equip Name": "Charge Slash",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-028": {
     "id": "CS03-028",
@@ -8299,7 +8368,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Town/Nightmare Police",
     "Skill/Equip Name": "Gravity Shot",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-029": {
     "id": "CS03-029",
@@ -8323,7 +8395,10 @@
     ],
     "Traits": "Net Navi | Gospel",
     "Skill/Equip Name": "Mag Ball",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-030": {
     "id": "CS03-030",
@@ -8349,7 +8424,10 @@
     "Skill/Equip Name": "Boobeam Beam",
     "tokens": [
       "Token023"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-031": {
     "id": "CS03-031",
@@ -8374,7 +8452,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army",
     "Skill/Equip Name": "Burning Charge",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-032": {
     "id": "CS03-032",
@@ -8398,7 +8479,10 @@
     ],
     "Traits": "Virus",
     "Skill/Equip Name": "B. Chip: Tree Bomb",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-033": {
     "id": "CS03-033",
@@ -8422,7 +8506,10 @@
     ],
     "Traits": "Robot",
     "Skill/Equip Name": "Pounce",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-034": {
     "id": "CS03-034",
@@ -8446,7 +8533,10 @@
     ],
     "Traits": "Net Navi",
     "Skill/Equip Name": "Snake Arrow",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-035": {
     "id": "CS03-035",
@@ -8470,7 +8560,10 @@
     ],
     "Traits": "Reploid/Maverick",
     "Skill/Equip Name": "Spike Ball",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-036": {
     "id": "CS03-036",
@@ -8494,7 +8587,10 @@
     ],
     "Traits": "Net Navi/Style Change | ACDC Town",
     "Skill/Equip Name": "Lead Tornado",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-037": {
     "id": "CS03-037",
@@ -8518,7 +8614,10 @@
     ],
     "Traits": "Robot | Robot Masters",
     "Skill/Equip Name": "Dust Crusher",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-038": {
     "id": "CS03-038",
@@ -8543,7 +8642,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army",
     "Skill/Equip Name": "Gravity Well",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-039": {
     "id": "CS03-039",
@@ -8568,7 +8670,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army",
     "Skill/Equip Name": "Acid Burst",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-040": {
     "id": "CS03-040",
@@ -8594,7 +8699,10 @@
     "Skill/Equip Name": "Gemini Laser",
     "tokens": [
       "Token024"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-041": {
     "id": "CS03-041",
@@ -8618,7 +8726,10 @@
     ],
     "Traits": "Net Navi",
     "Skill/Equip Name": "Get Ability",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-042": {
     "id": "CS03-042",
@@ -8642,7 +8753,10 @@
     ],
     "Traits": "Virus",
     "Skill/Equip Name": "B. Chip: Dash Attack",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-043": {
     "id": "CS03-043",
@@ -8666,7 +8780,10 @@
     ],
     "Traits": "Reploid/Maverick | Reploid",
     "Skill/Equip Name": "Double Cyclone",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-044": {
     "id": "CS03-044",
@@ -8691,7 +8808,10 @@
     ],
     "Traits": "Reploid/Maverick | Repliforce",
     "Skill/Equip Name": "EX Skill: Hienkyaku",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-045": {
     "id": "CS03-045",
@@ -8715,7 +8835,10 @@
     ],
     "Traits": "Robot | Robot Masters",
     "Skill/Equip Name": "Air Shooter",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-046": {
     "id": "CS03-046",
@@ -8739,7 +8862,10 @@
     ],
     "Traits": "Reploid/Maverick | Repliforce",
     "Skill/Equip Name": "Wing Spiral",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-047": {
     "id": "CS03-047",
@@ -8763,7 +8889,10 @@
     ],
     "Traits": "Net Navi",
     "Skill/Equip Name": "Round Tornado",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-048": {
     "id": "CS03-048",
@@ -8788,7 +8917,10 @@
     ],
     "Traits": "Reploid/Maverick | Sigma's Rebellion",
     "Skill/Equip Name": "Crystal Hunter",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-049": {
     "id": "CS03-049",
@@ -8812,7 +8944,10 @@
     ],
     "Traits": "Net Navi | World Three",
     "Skill/Equip Name": "Drill Drive",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-050": {
     "id": "CS03-050",
@@ -8836,7 +8971,10 @@
     ],
     "Traits": "Robot | Robot Masters",
     "Skill/Equip Name": "Hard Knuckle",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-051": {
     "id": "CS03-051",
@@ -8860,7 +8998,10 @@
     ],
     "Traits": "Net Navi",
     "Skill/Equip Name": "Punk Chain",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-052": {
     "id": "CS03-052",
@@ -8884,7 +9025,10 @@
     ],
     "Traits": "Net Navi | Gospel",
     "Skill/Equip Name": "Royal Wrecking Ball",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-053": {
     "id": "CS03-053",
@@ -8908,7 +9052,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army",
     "Skill/Equip Name": "Tornado Fang",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-054": {
     "id": "CS03-054",
@@ -8932,7 +9079,10 @@
     ],
     "Traits": "Human/Net Op | Gospel",
     "Skill/Equip Name": "B. Chip: Fast Gauge",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-055": {
     "id": "CS03-055",
@@ -8956,7 +9106,10 @@
     ],
     "Traits": "Human/Net Op",
     "Skill/Equip Name": "Masterful Operation",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-056": {
     "id": "CS03-056",
@@ -8980,7 +9133,10 @@
     ],
     "Traits": "Robot | Dr. Light's Lab",
     "Skill/Equip Name": "Super Fighting Robot",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-057": {
     "id": "CS03-057",
@@ -9004,7 +9160,10 @@
     ],
     "Traits": "Human/Net Op | Team Protoman",
     "Skill/Equip Name": "Heavy Fireworks",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-058": {
     "id": "CS03-058",
@@ -9031,7 +9190,10 @@
     "Skill/Equip Name": "Lengthy Interview",
     "tokens": [
       "Panel02"
-    ]
+    ],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-059": {
     "id": "CS03-059",
@@ -9055,7 +9217,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army/Nightmare Police",
     "Skill/Equip Name": "Law Enforcement",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-060": {
     "id": "CS03-060",
@@ -9079,7 +9244,10 @@
     ],
     "Traits": "Human/Net Op | Gospel",
     "Skill/Equip Name": "System Hijack",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-061": {
     "id": "CS03-061",
@@ -9103,7 +9271,10 @@
     ],
     "Traits": "Human/Net Op",
     "Skill/Equip Name": "Jewelry Shopping",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-062": {
     "id": "CS03-062",
@@ -9128,7 +9299,10 @@
     ],
     "Traits": "Human/Net Op | Gospel",
     "Skill/Equip Name": "Server Overcharge",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-063": {
     "id": "CS03-063",
@@ -9152,7 +9326,10 @@
     ],
     "Traits": "Human/Net Op",
     "Skill/Equip Name": "Wind God's Wrath",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-064": {
     "id": "CS03-064",
@@ -9176,7 +9353,10 @@
     ],
     "Traits": "Human/Net Op | Gospel",
     "Skill/Equip Name": "Fortification",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-065": {
     "id": "CS03-065",
@@ -9200,7 +9380,10 @@
     ],
     "Traits": "Battle Chip | Navi Era",
     "Skill/Equip Name": "B. Chip: Anti-Sword",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-066": {
     "id": "CS03-066",
@@ -9224,7 +9407,10 @@
     ],
     "Traits": "Parts | Robot Era",
     "Skill/Equip Name": "Power Shield",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-067": {
     "id": "CS03-067",
@@ -9249,7 +9435,7 @@
     "Traits": "Program Advance | Navi Era",
     "Skill/Equip Name": "Life Sword",
     "_legal": {
-      "Classic": 1
+      "Classic": 4
     }
   },
   "CS03-068": {
@@ -9274,7 +9460,10 @@
     ],
     "Traits": "Program/Navi Customizer | Navi Era",
     "Skill/Equip Name": "Oil Body",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-069": {
     "id": "CS03-069",
@@ -9298,7 +9487,10 @@
     ],
     "Traits": "Program/Navi Customizer | Navi Era",
     "Skill/Equip Name": "Fish",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-070": {
     "id": "CS03-070",
@@ -9323,7 +9515,7 @@
     "Traits": "Program Advance | Navi Era",
     "Skill/Equip Name": "Guts Shoot",
     "_legal": {
-      "Classic": 1
+      "Classic": 4
     }
   },
   "CS03-071": {
@@ -9348,7 +9540,10 @@
     ],
     "Traits": "Reploid/Maverick | Doppler Army/Nightmare Police",
     "Skill/Equip Name": "Rocket Shot",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "CS03-072": {
     "id": "CS03-072",
@@ -9372,7 +9567,10 @@
     ],
     "Traits": "Multibug Organism | Gospel",
     "Skill/Equip Name": "",
-    "tokens": []
+    "tokens": [],
+    "_legal": {
+      "Classic": 4
+    }
   },
   "Token001": {
     "id": "Token001",
